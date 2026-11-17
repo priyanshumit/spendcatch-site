@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpendCatch Privacy Policy</title>
+<meta name="description" content="How SpendCatch handles your data: it stays on your iPhone, with optional AI features you control.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><span class="name">SpendCatch</span></header>
+<nav><a href="./">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+
+<h1>Privacy Policy</h1>
+<p class="muted">Effective 17 November 2026</p>
+
+<div class="card">
+<p><strong>In short:</strong> SpendCatch keeps your data on your iPhone. There are no accounts, ads, analytics or tracking, and the developer never receives your data.</p>
+<p>The only time anything leaves your phone through SpendCatch is if you choose to use Claude for questions, with your own Anthropic API key. Then only what is listed below is sent, and only to Anthropic.</p>
+</div>
+
+<p>SpendCatch is an expense tracker made by Priyanshu Mittal, an independent developer ("we"). This policy explains what the app does with your information.</p>
+
+<h2>What SpendCatch stores on your iPhone</h2>
+<ul>
+<li><strong>Transactions from bank messages.</strong> iOS doesn't let apps read SMS. You set up a Shortcuts automation that hands bank messages to SpendCatch. If a message is recognised as a transaction, SpendCatch saves the transaction and that message's text with it. If it isn't recognised, it is discarded at once and never stored. SpendCatch keeps only counts of such messages, with no content.</li>
+<li><strong>Things you enter:</strong> manual expenses, notes, categories, account names, your monthly budget and app settings.</li>
+<li><strong>Location, only if you add it.</strong> Your Shortcuts automation can attach the phone's location when a payment message arrives, and you can attach your location to a manual entry. SpendCatch then stores the coordinates, a place name, and the city and area. SpendCatch never asks for your location on its own. To turn coordinates into place names it uses Apple's Maps services, which Apple's privacy policy covers.</li>
+</ul>
+<p>All of this stays in SpendCatch's storage on your iPhone. It is included in your iPhone's backups if you back it up, and is not synced or uploaded anywhere by SpendCatch. You can delete everything from Settings › Delete All Data, or by deleting the app. Export CSV creates a file only when you ask for one, and you choose where it goes.</p>
+
+<h2>Optional AI features</h2>
+<h3>Apple Intelligence</h3>
+<p>On iPhones that support Apple Intelligence, the Ask tab uses Apple's on-device model. Questions and answers are processed on your iPhone and SpendCatch sends nothing anywhere.</p>
+
+<h3>Claude by Anthropic</h3>
+<p>If you add your own Anthropic API key in Settings › AI and tap Allow on the screen that lists what is shared, SpendCatch uses Claude, made by Anthropic, to answer your questions. For each question, it sends Anthropic:</p>
+<ul>
+<li>your question;</li>
+<li>for the transactions needed to answer it: merchant, amount, date and time, category and account name;</li>
+<li>the city and area of payments made in person, for example "Indiranagar, Bengaluru".</li>
+</ul>
+<p>It never sends your SMS messages, notes, exact locations or the shops you visited, or card and account numbers. Long numbers in merchant names are masked first.</p>
+<p>The data goes directly from your iPhone to Anthropic using your API key. It never passes through, and is never seen by, the developer. Anthropic processes it under its own <a href="https://www.anthropic.com/legal/privacy">privacy policy</a> and terms. Your API key is stored in the iOS Keychain on your iPhone only. To stop, go to Settings › AI › Remove Key, which deletes the key; nothing more is sent after that.</p>
+
+<h2>Who else receives data</h2>
+<p>Only Apple, through iOS services you use (Shortcuts, Maps place names and Apple Intelligence), and Anthropic if you turn on Claude. We don't sell or share your data with anyone else, and we don't use it for advertising.</p>
+
+<h2>Children</h2>
+<p>SpendCatch is not directed at children under 13.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date. If what the app sends to Anthropic changes, the app asks for your permission again before sending anything.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy: open an issue at <a href="https://github.com/priyanshumit/spendcatch-site/issues">github.com/priyanshumit/spendcatch-site/issues</a>.</p>
+
+<hr>
+<p class="muted">SpendCatch · <a href="./">Support</a></p>
+</main>
+</body>
+</html>

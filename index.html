@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpendCatch Support</title>
+<meta name="description" content="Help for SpendCatch, the expense tracker that logs payments from your bank SMS.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><span class="name">SpendCatch</span></header>
+<nav><a href="./">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+
+<h1>SpendCatch support</h1>
+<p>SpendCatch logs your spending from bank SMS on your iPhone, sorts it into categories and shows where your money goes. Everything stays on your phone.</p>
+
+<h2>Setting up automatic capture</h2>
+<p>iOS doesn't let apps read messages, so SpendCatch uses a Shortcuts automation you create once:</p>
+<ol>
+<li>Open the Shortcuts app, go to Automation, and add a <strong>Message</strong> automation that runs immediately.</li>
+<li>Add the SpendCatch action <strong>Log Transaction</strong> and pass it the message.</li>
+<li>Optional: add <strong>Get Current Location</strong> and SpendCatch's <strong>Attach Location</strong> to record where you paid.</li>
+</ol>
+<p>The app walks you through this step by step in Settings › Setup Guide. To check a message without waiting for one, open Settings › Test a Message.</p>
+
+<h2>Questions</h2>
+<h3>Which banks work?</h3>
+<p>HDFC, ICICI, SBI, Axis and Kotak, other banks' UPI messages, credit card alerts, plus a general reader for most Indian bank SMS. If a payment message isn't picked up, paste it into Settings › Test a Message to see why. You can also tell us about it, with numbers removed, through the contact link below.</p>
+<h3>Are my messages stored?</h3>
+<p>Only messages recognised as transactions are kept, with the transaction they created. Anything else is discarded immediately. See the <a href="privacy.html">privacy policy</a>.</p>
+<h3>How does Ask work?</h3>
+<p>Ask answers questions about your own spending. On iPhones with Apple Intelligence it runs on the device. On other iPhones you can add your own Anthropic API key to use Claude. Anthropic bills that account directly, and the app shows a running estimate in Settings › AI. Every total in an answer is calculated by the app, so it matches the Insights tab.</p>
+<h3>How do I delete my data?</h3>
+<p>Settings › Delete All Data removes everything from your iPhone. Deleting the app does the same.</p>
+
+<h2>Contact</h2>
+<p>Report a problem or ask a question: <a href="https://github.com/priyanshumit/spendcatch-site/issues">github.com/priyanshumit/spendcatch-site/issues</a>. Please don't paste full account or card numbers.</p>
+
+<hr>
+<p class="muted">SpendCatch · <a href="privacy.html">Privacy Policy</a></p>
+</main>
+</body>
+</html>
