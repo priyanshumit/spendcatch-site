@@ -3,44 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpendCatch Support</title>
-<meta name="description" content="Help for SpendCatch, the expense tracker that logs payments from your bank SMS.">
+<title>SpendCatch for iPhone and Android</title>
+<meta name="description" content="SpendCatch turns your bank SMS into a list of what you spend, on iPhone and Android. Help for both, and how to write to us.">
+<meta property="og:title" content="SpendCatch">
+<meta property="og:description" content="Turns your bank SMS into a list of what you spend. Kept on your phone.">
+<meta property="og:image" content="https://priyanshumit.github.io/spendcatch-site/share.png">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="icon.png">
 </head>
 <body>
 <main>
-<header><img src="icon.png" alt=""><span class="name">SpendCatch</span></header>
-<nav><a href="./">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+<header>
+<a class="name" href="./"><img src="icon.png" alt="">SpendCatch</a>
+<nav aria-label="Pages"><a href="./" aria-current="page">Help</a><a href="privacy.html">Privacy on iPhone</a><a href="privacy-android.html">Privacy on Android</a></nav>
+</header>
 
-<h1>SpendCatch support</h1>
-<p>SpendCatch logs your spending from bank SMS on your iPhone, sorts it into categories and shows where your money goes. Your payments are kept on your phone. There is no account and no server.</p>
+<h1>Your bank SMS, added up</h1>
+<p class="lead">SpendCatch turns the messages your bank sends about payments into a list of what you spend, sorted and added up on your phone. It is free, without ads and without an account, for people with Indian bank accounts.</p>
 
-<h2>Setting up automatic capture</h2>
-<p>iOS doesn't let apps read messages, so SpendCatch uses a Shortcuts automation you create once:</p>
+<div class="phones">
+<img src="home-iphone.png" width="720" height="1036" alt="SpendCatch on an iPhone: what was spent in December, a bar for each day, and new payments to check">
+<img src="home-android.png" width="720" height="1036" alt="SpendCatch on an Android phone, with the same screen">
+</div>
+
+<div class="both">
+<section>
+<h2>On iPhone</h2>
+<p>Waiting for Apple's approval, and not in the App Store yet. Reading bank emails, and Ask on every iPhone, will come with version 1.1.</p>
+<p>An iPhone doesn't let apps read messages. Apple's Shortcuts app can hand them over, through an automation you make once:</p>
 <ol>
-<li>Open the Shortcuts app, go to Automation, and add a <strong>Message</strong> automation that runs immediately.</li>
-<li>Add the SpendCatch action <strong>Log Transaction</strong> and pass it the message.</li>
-<li>Optional: add <strong>Get Current Location</strong> and SpendCatch's <strong>Attach Location</strong> to record where you paid.</li>
+<li>In Shortcuts, open Automation and add a <strong>Message</strong> automation that runs immediately.</li>
+<li>Add SpendCatch's action <strong>Log Transaction</strong> and give it the message.</li>
+<li>If you want to see where you paid, add <strong>Attach Location</strong>, set to Current Location.</li>
 </ol>
-<p>The app walks you through this step by step in Settings › Set up the automation. To check a message without waiting for one, open Settings › Test a message.</p>
+<p>In the app, Settings › Set up the automation shows every step.</p>
+</section>
+<section>
+<h2>On Android</h2>
+<p>Being tested, and not on Google Play yet.</p>
+<p>SpendCatch reads the bank SMS itself, once you have agreed:</p>
+<ol>
+<li>Open SpendCatch. It explains what it reads, and why.</li>
+<li>Tap <strong>Agree and continue</strong>, and allow SMS when Android asks.</li>
+<li>If you want something to compare with, let it read your bank messages of past months too.</li>
+</ol>
+<p>If you'd rather not, tap Not now and add your payments by hand.</p>
+</section>
+</div>
 
+<div class="questions">
 <h2>Questions</h2>
+
 <h3>Which banks work?</h3>
-<p>HDFC, ICICI, SBI, Axis and Kotak, other banks' UPI messages, credit card alerts, plus a general reader for most Indian bank SMS. If a payment message isn't picked up, paste it into Settings › Test a message. There you can teach SpendCatch to read it, or tap Report this message to send it to us with its numbers removed.</p>
+<p>HDFC, ICICI, SBI, Axis and Kotak, the UPI messages of other banks, credit card alerts, and most other Indian bank SMS through a general reader. If a message about a payment isn't read, paste it into Settings › Test a message. There you can teach SpendCatch to read it, or tap Report this message to send it to us with its numbers removed.</p>
+
+<h3>A payment is missing. What can I do?</h3>
+<p>On iPhone, compare your automation with the steps in Settings › Set up the automation. On Android, open Settings › When payments are missing. Some phones hide bank messages from apps, or stop apps to save battery, and that page says what to change on yours. Settings › Messages not understood shows the bank messages of the last seven days that couldn't be read.</p>
+
+<h3>My bank stopped texting about small payments</h3>
+<p>From January 2027, banks don't have to send an SMS for payments up to ₹500. Many still email about them if they have your address. On iPhone, SpendCatch can read those emails through a second automation, and Settings › Set up bank emails shows how. The emails have to arrive in Apple's Mail app. On Android, add small payments with the plus button, where your usual ones come first.</p>
+
 <h3>Are my messages stored?</h3>
-<p>Only messages recognised as transactions are kept, with the transaction they created. Anything else is discarded immediately. See the <a href="privacy.html">privacy policy</a>.</p>
+<p>Only a message about a payment is kept, together with that payment and on your phone. Everything else, such as chats and one-time codes, is forgotten at once. The privacy pages have the details, for <a href="privacy.html">iPhone</a> and for <a href="privacy-android.html">Android</a>.</p>
+
 <h3>How does Ask work?</h3>
-<p>Ask answers questions about your own spending. On iPhones with Apple Intelligence it runs on the device. On other iPhones you can add your own Anthropic API key to use Claude. Anthropic bills that account directly, and the app shows a running estimate in Settings › AI. Every total in an answer is calculated by the app, so it matches the Insights tab.</p>
+<p>Ask answers questions about your own spending, on the phone itself. On iPhones with Apple Intelligence, Apple's model helps with that. If you would rather ask Claude, add your own Anthropic API key in Settings › AI. SpendCatch first shows you what would be sent, and Anthropic bills your account there directly. The app adds up every total itself, so an answer matches Insights.</p>
+
+<h3>Can I take my payments to another phone?</h3>
+<p>To another iPhone, or from one Android phone to another (Android 9 or newer), they move along when you set up the new phone from the old one. Between iPhone and Android, choose Export CSV in Settings on the old phone and Import CSV on the new one. The file holds your payments and notes, but not your settings, places or messages.</p>
+
 <h3>How do I delete my data?</h3>
-<p>Hold the delete button at the end of Settings. It removes everything from your iPhone. Deleting the app does the same.</p>
+<p>Hold the delete button at the end of Settings. It removes every payment, learned category and account from your phone, and keeps your settings. Deleting the app removes those too. If you connected Claude on an iPhone, first remove your key in Settings › AI, because iOS can keep it after the app is gone.</p>
 
-<h2>Contact</h2>
-<p>In the app, open Settings and tap <strong>Report a problem</strong> or <strong>Suggest an idea</strong>. It writes an email to us, and you see everything in it before you send it.</p>
-<p>You can also write at <a href="https://github.com/priyanshumit/spendcatch-site/issues">github.com/priyanshumit/spendcatch-site/issues</a>, where everyone can read it. Please don't paste account or card numbers.</p>
+<h2>Write to us</h2>
+<p>In the app, open Settings and tap <strong>Report a problem</strong> or <strong>Suggest an idea</strong>. You see everything that goes with it before you send it. On iPhone, add your email address if you'd like a reply. On Android, it goes out from your own email app.</p>
+<p>You can also write at <a href="https://github.com/priyanshumit/spendcatch-site/issues">github.com/priyanshumit/spendcatch-site/issues</a>, where everyone can read it. Please don't paste account or card numbers there.</p>
+</div>
 
-<hr>
-<p class="muted">SpendCatch · <a href="privacy.html">Privacy Policy</a></p>
+<footer><a href="privacy.html">Privacy on iPhone</a><a href="privacy-android.html">Privacy on Android</a></footer>
 </main>
 </body>
 </html>

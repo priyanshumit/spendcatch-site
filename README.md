@@ -1,8 +1,11 @@
 # SpendCatch
 
-Privacy policy and support pages for the SpendCatch iOS app, served with GitHub Pages:
+The website of SpendCatch, an expense tracker for iPhone and Android, served
+with GitHub Pages:
 
-- Support: https://priyanshumit.github.io/spendcatch-site/
-- Privacy policy: https://priyanshumit.github.io/spendcatch-site/privacy.html
+- Help: https://priyanshumit.github.io/spendcatch-site/
+- Privacy on iPhone: https://priyanshumit.github.io/spendcatch-site/privacy.html
+- Privacy on Android: https://priyanshumit.github.io/spendcatch-site/privacy-android.html
 
-Questions or problems: open an issue here.
+Questions or problems: open an issue here. Please don't paste account or card
+numbers, everyone can read it.

@@ -3,29 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpendCatch Privacy Policy</title>
-<meta name="description" content="How SpendCatch handles your data: it is kept on your iPhone, and shared only when you choose.">
+<title>SpendCatch for iPhone: Privacy Policy</title>
+<meta name="description" content="How SpendCatch for iPhone handles your data: it is kept on your iPhone, and shared only when you choose.">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="icon.png">
 </head>
 <body>
-<main>
-<header><img src="icon.png" alt=""><span class="name">SpendCatch</span></header>
-<nav><a href="./">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+<main class="text">
+<header>
+<a class="name" href="./"><img src="icon.png" alt="">SpendCatch</a>
+<nav aria-label="Pages"><a href="./">Help</a><a href="privacy.html" aria-current="page">Privacy on iPhone</a><a href="privacy-android.html">Privacy on Android</a></nav>
+</header>
 
-<h1>Privacy Policy</h1>
-<p class="muted">Effective 26 December 2026</p>
+<h1>Privacy Policy for iPhone</h1>
+<p class="muted">Effective 28 December 2026</p>
 
 <div class="card">
 <p><strong>In short:</strong> SpendCatch keeps your data on your iPhone. There are no accounts, ads, analytics or tracking, and the developer receives nothing unless you write to us.</p>
-<p>Something leaves your phone through SpendCatch only if you choose it: when you ask Claude a question with your own Anthropic API key, when you add places to your payments, so that Apple Maps can name them, or when you send us an email from Settings. What is sent in each case is listed below.</p>
+<p>Something leaves your phone through SpendCatch only if you choose it: when you ask Claude a question with your own Anthropic API key, when you add places to your payments, so that Apple Maps can name them, or when you send us a problem or an idea from Settings. What is sent in each case is listed below.</p>
 </div>
 
-<p>SpendCatch is an expense tracker made by Priyanshu Mittal, an independent developer ("we"). This policy explains what the app does with your information.</p>
+<p>SpendCatch is an expense tracker made by Priyanshu Mittal, an independent developer ("we"). This policy is about the iPhone app and explains what it does with your information. <a href="privacy-android.html">The Android app has its own page.</a></p>
 
 <h2>What SpendCatch stores on your iPhone</h2>
 <ul>
 <li><strong>Transactions from bank messages.</strong> iOS doesn't let apps read SMS. You set up a Shortcuts automation that hands every message you receive to SpendCatch, personal ones included, and SpendCatch checks each one on your iPhone. If a message is recognised as a transaction, SpendCatch saves the transaction and that message's text with it. If it isn't recognised, it is discarded at once and never stored. SpendCatch keeps only counts of such messages, with no content.</li>
+<li><strong>Transactions from bank emails, only if you set this up.</strong> A second Shortcuts automation can hand SpendCatch the emails from the addresses you enter in it. SpendCatch treats them like messages: it checks each one on your iPhone, keeps the email's text only with a transaction, and discards everything else. SpendCatch can't open your mailbox and doesn't know your email password.</li>
 <li><strong>Things you enter:</strong> manual expenses, notes, categories, account names, your monthly budget and app settings.</li>
 <li><strong>Location, only if you add it.</strong> Your Shortcuts automation can attach the phone's location when a payment message arrives, and you can attach your location to a manual entry. SpendCatch then stores the coordinates, a place name, and the city and area. SpendCatch never asks for your location on its own. To name the place it uses Apple Maps, which gets the coordinates and the name of the shop or person you paid, but not the amount or anything else about the payment. <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> covers this.</li>
 </ul>
@@ -42,21 +45,24 @@
 <li>for the transactions needed to answer it: merchant, amount, date and time, category and account name;</li>
 <li>the city and area of payments made in person, for example "Indiranagar, Bengaluru".</li>
 </ul>
-<p>It never sends your SMS messages, notes, exact locations or the shops you visited, or card and account numbers. Long numbers in merchant names are masked first.</p>
-<p>The data goes directly from your iPhone to Anthropic using your API key. It never passes through, and is never seen by, the developer. Anthropic processes it under its own <a href="https://www.anthropic.com/legal/privacy">privacy policy</a> and terms. Your API key is stored in the iOS Keychain on your iPhone only. To stop, go to Settings › AI › Remove the key, which deletes it; nothing more is sent after that.</p>
+<p>It never sends your SMS messages or emails, notes, exact locations or the shops you visited, or card and account numbers. Long numbers in merchant names are masked first.</p>
+<p>The data goes directly from your iPhone to Anthropic using your API key. It never passes through, and is never seen by, the developer. Anthropic processes it under its own <a href="https://www.anthropic.com/legal/privacy">privacy policy</a> and terms. Your API key is stored in the iOS Keychain on your iPhone only. To stop, go to Settings › AI › Remove the key, which deletes it; nothing more is sent after that. Do this before you delete the app, because iOS can keep the key otherwise.</p>
 
 <h2>When you write to us</h2>
-<p>Report a problem and Suggest an idea, in Settings, write an email in your own mail app. It contains:</p>
+<p>Report a problem and Suggest an idea, in Settings, send us:</p>
 <ul>
 <li>what you wrote;</li>
+<li>your email address, if you add it because you'd like a reply;</li>
 <li>the versions of SpendCatch and iOS, and your iPhone's model;</li>
 <li>for a problem, how many messages SpendCatch checked, added and couldn't read in the last 14 days, as numbers only;</li>
-<li>if you report a bank message that wasn't read, that message, with every digit replaced and the name in a UPI ID removed.</li>
+<li>if you report a bank message that wasn't read, that message and its sender, with every digit replaced and the name in a UPI ID removed.</li>
 </ul>
-<p>You see all of it first, can change it, and send it yourself. As with any email, we also receive your address. We use what you send to answer you and to improve SpendCatch, and for nothing else. Ask us at any time and we will delete it.</p>
+<p>You see all of it before you send it. It is kept in a database in Apple's iCloud, where nobody else who uses SpendCatch can read it. iCloud marks it with a code for your account. The code is the same each time you write, and doesn't tell us who you are.</p>
+<p>In version 1.0 of SpendCatch, on an iPhone that isn't signed in to iCloud, or if sending fails, it can go as an email from your own email app instead. We then also receive the address it comes from.</p>
+<p>We use what you send to answer you and to improve SpendCatch, and for nothing else. Ask us at any time and we will delete it. If you didn't leave an address, tell us roughly when you wrote and what about, so that we can find it.</p>
 
 <h2>Who else receives data</h2>
-<p>Only Apple, through iOS services you use (Shortcuts, Apple Maps and Apple Intelligence), Anthropic if you turn on Claude, and the email providers that carry your message if you write to us. We don't sell or share your data with anyone else, and we don't use it for advertising.</p>
+<p>Only Apple, through iOS services you use (Shortcuts, Apple Maps and Apple Intelligence) and through iCloud, which keeps what you send us; Anthropic, if you turn on Claude; and the email providers that carry your message, if you write to us by email. We don't sell or share your data with anyone else, and we don't use it for advertising.</p>
 
 <h2>Children</h2>
 <p>SpendCatch is not directed at children under 13.</p>
@@ -65,10 +71,9 @@
 <p>If this policy changes, the new version will be posted on this page with a new effective date. If what the app sends to Anthropic changes, the app asks for your permission again before sending anything.</p>
 
 <h2>Contact</h2>
-<p>Questions about privacy: write to us from Settings › Report a problem, or at <a href="https://github.com/priyanshumit/spendcatch-site/issues">github.com/priyanshumit/spendcatch-site/issues</a>, where everyone can read it.</p>
+<p>Questions about privacy: write to us from Settings › Report a problem, with your email address if you'd like an answer, or at <a href="https://github.com/priyanshumit/spendcatch-site/issues">github.com/priyanshumit/spendcatch-site/issues</a>, where everyone can read it.</p>
 
-<hr>
-<p class="muted">SpendCatch · <a href="./">Support</a></p>
+<footer><a href="./">Help</a><a href="privacy-android.html">Privacy on Android</a></footer>
 </main>
 </body>
 </html>

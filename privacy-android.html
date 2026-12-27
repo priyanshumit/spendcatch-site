@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpendCatch for Android: Privacy Policy</title>
+<meta name="description" content="How SpendCatch for Android handles your data: it reads bank SMS on your phone, keeps payments there, and shares something only when you choose.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<main class="text">
+<header>
+<a class="name" href="./"><img src="icon.png" alt="">SpendCatch</a>
+<nav aria-label="Pages"><a href="./">Help</a><a href="privacy.html">Privacy on iPhone</a><a href="privacy-android.html" aria-current="page">Privacy on Android</a></nav>
+</header>
+
+<h1>Privacy Policy for Android</h1>
+<p class="muted">Effective 28 December 2026</p>
+
+<div class="card">
+<p><strong>In short:</strong> SpendCatch reads your SMS on your phone to find payments, and keeps those payments on your phone. There are no accounts, ads, analytics or tracking. Your messages are never sent to us or to anyone else.</p>
+<p>Something leaves your phone through SpendCatch only if you choose it: when you ask Claude a question with your own Anthropic API key, when you write to us, or when you export a file. What is sent in each case is listed below.</p>
+</div>
+
+<p>SpendCatch is an expense tracker made by Priyanshu Mittal, an independent developer ("we"). This policy is about the Android app and explains what it does with your information. <a href="privacy.html">The iPhone app has its own page.</a></p>
+
+<h2>Your SMS messages</h2>
+<p>With your permission, SpendCatch reads the SMS messages on your phone: each one as it arrives, those that arrived while the app couldn't run, and those of past months if you ask it to. It checks them on the phone itself.</p>
+<ul>
+<li><strong>A bank's message about a payment</strong> becomes a payment in your list: the amount, the shop or person, the account, the date and a category. The text of that message is saved with the payment, so that you can check it.</li>
+<li><strong>Any other message</strong>, such as a chat, an offer or a one-time code, is forgotten at once. It is not saved, and nothing about it is recorded.</li>
+<li><strong>Bank messages that couldn't be read</strong> can be shown to you in Settings, under Messages not understood. SpendCatch reads them from your phone's messages at that moment and doesn't save them.</li>
+</ul>
+<p>SpendCatch never sends SMS messages, and never passes any on. It asks for this permission only after explaining it, and works without it: you can add payments by hand. You can turn it off at any time in your phone's settings.</p>
+
+<h2>What SpendCatch stores on your phone</h2>
+<ul>
+<li>Payments, with the bank message they came from.</li>
+<li>Things you enter: payments, notes, categories, account names, your monthly budget and the app's settings.</li>
+<li>Message formats you teach it: the wording of your example, with its numbers hidden.</li>
+<li>When you delete a payment that came from a message, the time and length of that message, so that it isn't added again.</li>
+<li>Your Anthropic API key, if you add one, encrypted with a key that only this phone holds.</li>
+</ul>
+<p>SpendCatch leaves itself out of Google's cloud backup. When you set up a new phone directly from this one, Android 9 and later can copy your payments and settings to it, but not your API key. You can delete all payments, learned categories and accounts at the end of Settings. Deleting the app removes everything else as well.</p>
+
+<h2>Claude by Anthropic, only if you connect it</h2>
+<p>Ask answers questions about your payments on the phone itself. If you add your own Anthropic API key in Settings › AI and agree on the screen that lists what is shared, Claude, made by Anthropic, can answer them instead. For each question, SpendCatch then sends Anthropic:</p>
+<ul>
+<li>your question;</li>
+<li>for the payments needed to answer it: shop or person, amount, date and time, category and account name.</li>
+</ul>
+<p>It never sends your SMS messages, notes, or card and account numbers. Long numbers in names are masked first. The data goes directly from your phone to Anthropic using your API key. It never passes through us, and we never see it. Anthropic processes it under its own <a href="https://www.anthropic.com/legal/privacy">privacy policy</a> and terms. To stop, remove the key in Settings › AI; nothing more is sent after that.</p>
+
+<h2>When you write to us</h2>
+<p>Report a problem and Suggest an idea, in Settings, open your own email app with a message that you can read and change before you send it: what you wrote, the versions of SpendCatch and Android, your phone's model, and, for a problem, how many bank messages were added and not read lately, as numbers only. If you report a bank message, every digit in it is replaced first. We also receive the address you write from. We use it to answer you and to improve SpendCatch, and for nothing else. Ask us at any time and we will delete it.</p>
+
+<h2>Files you export</h2>
+<p>Export CSV writes your payments to a file when you ask for one, without the messages they came from. You choose where it goes.</p>
+
+<h2>Who else receives data</h2>
+<p>Anthropic, if you connect Claude, and the email providers that carry your message, if you write to us. If you have agreed to share usage and diagnostics with Google, Google Play tells us when the app crashes and on which kind of phone; these reports don't contain your payments or messages. We don't sell or share your data with anyone else, and we don't use it for advertising.</p>
+
+<h2>Children</h2>
+<p>SpendCatch is meant for adults with a bank account and is not directed at children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date. If what the app sends to Anthropic changes, the app asks for your permission again before sending anything.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy: write to us from Settings › Report a problem, or at <a href="https://github.com/priyanshumit/spendcatch-site/issues">github.com/priyanshumit/spendcatch-site/issues</a>, where everyone can read it.</p>
+
+<footer><a href="./">Help</a><a href="privacy.html">Privacy on iPhone</a></footer>
+</main>
+</body>
+</html>
