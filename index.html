@@ -29,8 +29,15 @@
 <div class="both">
 <section>
 <h2>On iPhone</h2>
-<p>Waiting for Apple's approval, and not in the App Store yet. Reading bank emails, and Ask on every iPhone, will come with version 1.1.</p>
-<p>An iPhone doesn't let apps read messages. Apple's Shortcuts app can hand them over, through an automation you make once:</p>
+<p>Waiting for Apple's approval, and not in the App Store yet. Reading bank emails, Ask on every iPhone, and naming UPI IDs will come with version 1.1.</p>
+<p>An iPhone doesn't let apps read messages. Apple's Shortcuts app can hand them over, through an automation you set up once, after installing SpendCatch. On iOS 27 it is ready-made:</p>
+<ol>
+<li>On your iPhone, open <a href="https://www.icloud.com/shortcuts/a5d90de70faf48fda2d411c34de4a07c">SpendCatch SMS</a> and tap <strong>Add Shortcut</strong>.</li>
+<li>In All Shortcuts, tap the play button on it, then <strong>Allow</strong>.</li>
+<li>Go back to Library, tap <strong>Automation</strong>, and turn on the switch for SpendCatch SMS.</li>
+</ol>
+<p>If you want to see where you paid, take <a href="https://www.icloud.com/shortcuts/99cbf855bc444e44a19127aa816e491d">SpendCatch SMS and place</a> instead. Once you have added it, tap it, then Edit if you see that at the top. Under Attach Current Location tap Allow Access, then Allow While Using App. Go back, even if the warning is still there, and carry on with the play button.</p>
+<p>On an older iOS you make the automation yourself:</p>
 <ol>
 <li>In Shortcuts, open Automation and add a <strong>Message</strong> automation that runs immediately.</li>
 <li>Add SpendCatch's action <strong>Log Transaction</strong> and give it the message.</li>
@@ -59,6 +66,9 @@
 
 <h3>A payment is missing. What can I do?</h3>
 <p>On iPhone, compare your automation with the steps in Settings › Set up the automation. On Android, open Settings › When payments are missing. Some phones hide bank messages from apps, or stop apps to save battery, and that page says what to change on yours. Settings › Messages not understood shows the bank messages of the last seven days that couldn't be read.</p>
+
+<h3>Why does a payment show a UPI ID instead of a name?</h3>
+<p>Some banks' messages have no name in them, only a UPI ID or the end of one, such as *5678@upi. Open the payment, tap the UPI ID and type a name, or pick one of the suggestions below it. Your other payments to that UPI ID get the name too, and so do the next ones. If several shops use the same UPI ID, tap Only this one after naming it.</p>
 
 <h3>My bank stopped texting about small payments</h3>
 <p>From January 2027, banks don't have to send an SMS for payments up to ₹500. Many still email about them if they have your address. On iPhone, SpendCatch can read those emails through a second automation, and Settings › Set up bank emails shows how. The emails have to arrive in Apple's Mail app. On Android, add small payments with the plus button, where your usual ones come first.</p>
